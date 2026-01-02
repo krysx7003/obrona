@@ -1,5 +1,8 @@
 # Pytania na obronę
 
+## Kierunek: Informatyka Techniczna
+## Specjalność: Systemy informatyki w medycynie
+
 - [ ] Paradygmaty programowania obiektowego.
 - [ ] Arytmetyka stało- i zmiennoprzecinkowa.
 - [ ] Normalizacja schematu bazy danych.
