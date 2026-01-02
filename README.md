@@ -1,7 +1,6 @@
 # Pytania na obronę
 
 ## Kierunek: Informatyka Techniczna
-## Specjalność: Systemy informatyki w medycynie
 
 - [ ] Paradygmaty programowania obiektowego.
 - [ ] Arytmetyka stało- i zmiennoprzecinkowa.
@@ -15,6 +14,9 @@
 - [ ] Fizyczne nośniki danych – stosowane technologie, struktury oraz metody
 kodowania informacji.
 - [ ] Struktury medycznych systemów informatycznych – porównanie, wady i zalety.
+
+## Specjalność: Systemy informatyki w medycynie
+
 - [ ] Gromadzenie informacji medycznych – klasyfikacje, rekordy pacjenta.
 - [ ] Metody tworzenia harmonogramu projektu.
 - [ ] Zarządzanie ryzykiem i jakością w projekcie.
