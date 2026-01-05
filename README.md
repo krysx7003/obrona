@@ -4,7 +4,7 @@
 
 - [x] Paradygmaty programowania obiektowego.
 - [ ] Arytmetyka stało- i zmiennoprzecinkowa.
-- [ ] Normalizacja schematu bazy danych.
+- [x] Normalizacja schematu bazy danych.
 - [ ] Model warstwowy TCP/IP.
 - [ ] Ocena złożoności algorytmów.
 - [ ] Język UML w projektowaniu oprogramowania.
