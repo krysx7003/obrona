@@ -6,7 +6,7 @@
 - [ ] Arytmetyka stało- i zmiennoprzecinkowa.
 - [x] Normalizacja schematu bazy danych.
 - [ ] Model warstwowy TCP/IP.
-- [ ] Ocena złożoności algorytmów.
+- [x] Ocena złożoności algorytmów.
 - [ ] Język UML w projektowaniu oprogramowania.
 - [ ] Generowanie realistycznych obrazów scen 3-D za pomocą metody śledzenia promieni.
 - [ ] Mechanizmy systemu operacyjnego wspomagające synchronizację procesów.
