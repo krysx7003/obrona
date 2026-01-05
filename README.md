@@ -2,7 +2,7 @@
 
 ## Kierunek: Informatyka Techniczna
 
-- [ ] Paradygmaty programowania obiektowego.
+- [x] Paradygmaty programowania obiektowego.
 - [ ] Arytmetyka stało- i zmiennoprzecinkowa.
 - [ ] Normalizacja schematu bazy danych.
 - [ ] Model warstwowy TCP/IP.
@@ -13,10 +13,10 @@
 - [ ] Programowalne scalone układy cyfrowe PLD, CPLD oraz FPGA.
 - [ ] Fizyczne nośniki danych – stosowane technologie, struktury oraz metody
 kodowania informacji.
-- [ ] Struktury medycznych systemów informatycznych – porównanie, wady i zalety.
 
 ## Specjalność: Systemy informatyki w medycynie
 
+- [ ] Struktury medycznych systemów informatycznych – porównanie, wady i zalety.
 - [ ] Gromadzenie informacji medycznych – klasyfikacje, rekordy pacjenta.
 - [ ] Metody tworzenia harmonogramu projektu.
 - [ ] Zarządzanie ryzykiem i jakością w projekcie.
