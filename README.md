@@ -3,7 +3,7 @@
 ## Kierunek: Informatyka Techniczna
 
 - [x] Paradygmaty programowania obiektowego.
-- [ ] Arytmetyka stało- i zmiennoprzecinkowa.
+- [x] Arytmetyka stało- i zmiennoprzecinkowa.
 - [x] Normalizacja schematu bazy danych.
 - [x] Model warstwowy TCP/IP.
 - [x] Ocena złożoności algorytmów.
