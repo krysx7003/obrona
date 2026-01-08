@@ -5,7 +5,7 @@
 - [x] Paradygmaty programowania obiektowego.
 - [ ] Arytmetyka stało- i zmiennoprzecinkowa.
 - [x] Normalizacja schematu bazy danych.
-- [ ] Model warstwowy TCP/IP.
+- [x] Model warstwowy TCP/IP.
 - [x] Ocena złożoności algorytmów.
 - [ ] Język UML w projektowaniu oprogramowania.
 - [ ] Generowanie realistycznych obrazów scen 3-D za pomocą metody śledzenia promieni.
