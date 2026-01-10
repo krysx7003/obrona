@@ -11,7 +11,7 @@
 - [x] Generowanie realistycznych obrazów scen 3-D za pomocą metody śledzenia promieni.
 - [x] Mechanizmy systemu operacyjnego wspomagające synchronizację procesów.
 - [ ] Programowalne scalone układy cyfrowe PLD, CPLD oraz FPGA.
-- [ ] Fizyczne nośniki danych – stosowane technologie, struktury oraz metody
+- [x] Fizyczne nośniki danych – stosowane technologie, struktury oraz metody
 kodowania informacji.
 
 ## Specjalność: Systemy informatyki w medycynie
