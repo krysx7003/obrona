@@ -7,7 +7,7 @@
 - [x] Normalizacja schematu bazy danych.
 - [x] Model warstwowy TCP/IP.
 - [x] Ocena złożoności algorytmów.
-- [ ] Język UML w projektowaniu oprogramowania.
+- [x] Język UML w projektowaniu oprogramowania.
 - [x] Generowanie realistycznych obrazów scen 3-D za pomocą metody śledzenia promieni.
 - [x] Mechanizmy systemu operacyjnego wspomagające synchronizację procesów.
 - [ ] Programowalne scalone układy cyfrowe PLD, CPLD oraz FPGA.
