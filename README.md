@@ -16,8 +16,8 @@ kodowania informacji.
 
 ## Specjalność: Systemy informatyki w medycynie
 
-- [ ] Struktury medycznych systemów informatycznych – porównanie, wady i zalety.
-- [ ] Gromadzenie informacji medycznych – klasyfikacje, rekordy pacjenta.
+- [x] Struktury medycznych systemów informatycznych – porównanie, wady i zalety.
+- [x] Gromadzenie informacji medycznych – klasyfikacje, rekordy pacjenta.
 - [ ] Metody tworzenia harmonogramu projektu.
 - [ ] Zarządzanie ryzykiem i jakością w projekcie.
 - [ ] Wymień składowe modelu matematycznego opisującego obraz cyfrowy wraz z
