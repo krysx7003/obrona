@@ -18,8 +18,8 @@ kodowania informacji.
 
 - [x] Struktury medycznych systemów informatycznych – porównanie, wady i zalety.
 - [x] Gromadzenie informacji medycznych – klasyfikacje, rekordy pacjenta.
-- [ ] Metody tworzenia harmonogramu projektu.
-- [ ] Zarządzanie ryzykiem i jakością w projekcie.
+- [x] Metody tworzenia harmonogramu projektu.
+- [x] Zarządzanie ryzykiem i jakością w projekcie.
 - [ ] Wymień składowe modelu matematycznego opisującego obraz cyfrowy wraz z
 krótkim ich opisem.
 - [ ] Zadania i metody cyfrowego przetwarzania sygnałów i obrazów biomedycznych
