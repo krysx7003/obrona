@@ -25,5 +25,5 @@ krótkim ich opisem.
 - [ ] Zadania i metody cyfrowego przetwarzania sygnałów i obrazów biomedycznych
 - [ ] Modelowanie procesów farmakokinetycznych.
 - [ ] Eksploracja danych medycznych.
-- [ ] Prawne aspekty przetwarzania danych medycznych
-- [ ] HTTP we wzorcu architektonicznym REST
+- [x] Prawne aspekty przetwarzania danych medycznych
+- [x] HTTP we wzorcu architektonicznym REST
