@@ -22,7 +22,7 @@ kodowania informacji.
 - [x] Zarządzanie ryzykiem i jakością w projekcie.
 - [x] Wymień składowe modelu matematycznego opisującego obraz cyfrowy wraz z
 krótkim ich opisem.
-- [ ] Zadania i metody cyfrowego przetwarzania sygnałów i obrazów biomedycznych
+- [x] Zadania i metody cyfrowego przetwarzania sygnałów i obrazów biomedycznych
 - [ ] Modelowanie procesów farmakokinetycznych.
 - [ ] Eksploracja danych medycznych.
 - [x] Prawne aspekty przetwarzania danych medycznych
