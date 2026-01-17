@@ -20,7 +20,7 @@ kodowania informacji.
 - [x] Gromadzenie informacji medycznych – klasyfikacje, rekordy pacjenta.
 - [x] Metody tworzenia harmonogramu projektu.
 - [x] Zarządzanie ryzykiem i jakością w projekcie.
-- [ ] Wymień składowe modelu matematycznego opisującego obraz cyfrowy wraz z
+- [x] Wymień składowe modelu matematycznego opisującego obraz cyfrowy wraz z
 krótkim ich opisem.
 - [ ] Zadania i metody cyfrowego przetwarzania sygnałów i obrazów biomedycznych
 - [ ] Modelowanie procesów farmakokinetycznych.
