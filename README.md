@@ -24,6 +24,6 @@ kodowania informacji.
 krótkim ich opisem.
 - [x] Zadania i metody cyfrowego przetwarzania sygnałów i obrazów biomedycznych
 - [ ] Modelowanie procesów farmakokinetycznych.
-- [ ] Eksploracja danych medycznych.
+- [x] Eksploracja danych medycznych.
 - [x] Prawne aspekty przetwarzania danych medycznych
 - [x] HTTP we wzorcu architektonicznym REST
